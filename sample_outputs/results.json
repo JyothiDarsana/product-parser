@@ -1,0 +1,170 @@
+[
+  {
+    "test_id": 1,
+    "approach": "function_calling",
+    "description": "Indian currency + casual language",
+    "input": "Nike Air Max 90 – great for running, just ₹4,500 only!",
+    "output": {
+      "name": "Nike Air Max 90",
+      "price": 4500.0,
+      "category": "Footwear"
+    },
+    "error": null
+  },
+  {
+    "test_id": 1,
+    "approach": "json_mode",
+    "description": "Indian currency + casual language",
+    "input": "Nike Air Max 90 – great for running, just ₹4,500 only!",
+    "output": {
+      "name": "Nike Air Max 90",
+      "price": 4500.0,
+      "category": "Running Shoes"
+    },
+    "error": null
+  },
+  {
+    "test_id": 2,
+    "approach": "function_calling",
+    "description": "Pipe-separated, explicit category, USD price",
+    "input": "Sony WH-1000XM5 | Wireless Headphones | Electronics | $349.99",
+    "output": {
+      "name": "Sony WH-1000XM5",
+      "price": 349.99,
+      "category": "Electronics"
+    },
+    "error": null
+  },
+  {
+    "test_id": 2,
+    "approach": "json_mode",
+    "description": "Pipe-separated, explicit category, USD price",
+    "input": "Sony WH-1000XM5 | Wireless Headphones | Electronics | $349.99",
+    "output": {
+      "name": "Sony WH-1000XM5",
+      "price": 349.99,
+      "category": "Electronics"
+    },
+    "error": null
+  },
+  {
+    "test_id": 3,
+    "approach": "function_calling",
+    "description": "Handmade item, approximate price in rupees, vague category",
+    "input": "Handmade brown leather wallet, costs approx 850 rupees, accessories",
+    "output": {
+      "name": "Handmade brown leather wallet",
+      "price": 850.0,
+      "category": "Accessories"
+    },
+    "error": null
+  },
+  {
+    "test_id": 3,
+    "approach": "json_mode",
+    "description": "Handmade item, approximate price in rupees, vague category",
+    "input": "Handmade brown leather wallet, costs approx 850 rupees, accessories",
+    "output": {
+      "name": "Handmade brown leather wallet",
+      "price": 850.0,
+      "category": "accessories"
+    },
+    "error": null
+  },
+  {
+    "test_id": 4,
+    "approach": "function_calling",
+    "description": "No price listed — should return null for price",
+    "input": "Organic green tea powder — no price listed, health & wellness",
+    "output": {
+      "name": "Organic green tea powder",
+      "price": null,
+      "category": "Health & Wellness"
+    },
+    "error": null
+  },
+  {
+    "test_id": 4,
+    "approach": "json_mode",
+    "description": "No price listed — should return null for price",
+    "input": "Organic green tea powder — no price listed, health & wellness",
+    "output": {
+      "name": "Organic green tea powder",
+      "price": null,
+      "category": "health & wellness"
+    },
+    "error": null
+  },
+  {
+    "test_id": 5,
+    "approach": "function_calling",
+    "description": "Indian lakh number format (1,20,000)",
+    "input": "ASUS ROG Strix laptop, gaming, 16GB RAM, priced at 1,20,000 INR",
+    "output": {
+      "name": "ASUS ROG Strix laptop",
+      "price": 120000.0,
+      "category": "Gaming"
+    },
+    "error": null
+  },
+  {
+    "test_id": 5,
+    "approach": "json_mode",
+    "description": "Indian lakh number format (1,20,000)",
+    "input": "ASUS ROG Strix laptop, gaming, 16GB RAM, priced at 1,20,000 INR",
+    "output": {
+      "name": "ASUS ROG Strix laptop",
+      "price": 120000.0,
+      "category": "gaming laptop"
+    },
+    "error": null
+  },
+  {
+    "test_id": 6,
+    "approach": "function_calling",
+    "description": "Euro currency, sportswear category",
+    "input": "Adidas Ultraboost 22 running shoes — sleek white colorway, €179.95, sportswear",
+    "output": {
+      "name": "Adidas Ultraboost 22",
+      "price": 179.95,
+      "category": "Footwear"
+    },
+    "error": null
+  },
+  {
+    "test_id": 6,
+    "approach": "json_mode",
+    "description": "Euro currency, sportswear category",
+    "input": "Adidas Ultraboost 22 running shoes — sleek white colorway, €179.95, sportswear",
+    "output": {
+      "name": "Adidas Ultraboost 22 running shoes",
+      "price": 179.95,
+      "category": "sportswear"
+    },
+    "error": null
+  },
+  {
+    "test_id": 7,
+    "approach": "function_calling",
+    "description": "Minimal input — just name and price, no category hint",
+    "input": "BlueAir 411 air purifier $99",
+    "output": {
+      "name": "BlueAir 411 air purifier",
+      "price": 99.0,
+      "category": "Home Appliances"
+    },
+    "error": null
+  },
+  {
+    "test_id": 7,
+    "approach": "json_mode",
+    "description": "Minimal input — just name and price, no category hint",
+    "input": "BlueAir 411 air purifier $99",
+    "output": {
+      "name": "BlueAir 411 air purifier",
+      "price": 99.0,
+      "category": "Air Purifier"
+    },
+    "error": null
+  }
+]
